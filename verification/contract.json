@@ -1,0 +1,8 @@
+{
+  "scope": "非致命断言收集器。检查文本和整型序列，首个不一致位置保留字段名与值。",
+  "domain": "两个长度为 3 的整数数组，元素为 0/1，穷举 64 对。",
+  "mutant": [
+    "    for i in min(a.len, b.len) { if a[i] != b[i] { return check(r, false, str(path, \"[\", i, \"]: \", a[i], \" != \", b[i])); } }",
+    "    for i in min(a.len, b.len) { if a[i] == b[i] { return check(r, false, str(path, \"[\", i, \"]: \", a[i], \" != \", b[i])); } }"
+  ]
+}
